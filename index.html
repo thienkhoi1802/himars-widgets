@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hai widget HIMARS</title>
+  <style>
+    body { margin: 0; color: #222; font: 16px/1.5 Arial, sans-serif; }
+    header, footer { max-width: 640px; margin: 32px auto; padding-inline: 16px; }
+    h1 { line-height: 1.2; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    footer { min-height: 32vh; }
+  </style>
+  <script type="module" src="./kham-pha-himars/widget.js"></script>
+  <script type="module" src="./ban-va-chay/widget.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Hai widget HIMARS</h1>
+    <nav aria-label="Đến đồ họa">
+      <a href="#kham-pha-himars">Khám phá M142 HIMARS</a>
+      <a href="#ban-va-chay">Bắn và chạy</a>
+    </nav>
+  </header>
+  <main>
+    <div id="kham-pha-himars" data-himars-widget="kham-pha-himars"></div>
+    <div id="ban-va-chay" data-himars-widget="ban-va-chay"></div>
+  </main>
+  <footer><a href="https://vnexpress.net/phao-phan-luc-my-khien-nga-e-ngai-tren-chien-truong-ukraine-4489791.html">Bài gốc trên VnExpress</a></footer>
+</body>
+</html>
